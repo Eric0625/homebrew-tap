@@ -1,6 +1,6 @@
 cask "claude-monitor" do
-  version "1.0.0"
-  sha256 "6bde83116ad3219bc3dc7c2892b2a9564e89c6a86ca815fc8eac74f1543e16d0"
+  version "1.1.0"
+  sha256 "75c7631ad34045e66b0967fa842fb92b0a7deb92c6c36cca3d72b8d247eeeda8"
 
   url "https://github.com/Eric0625/ClaudeMonitor/releases/download/v#{version}/ClaudeMonitor-#{version}.zip"
   name "Claude Monitor"
